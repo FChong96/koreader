@@ -10,6 +10,8 @@ local function probeDevice()
             return require("device/bookeen/device")
         elseif platform:sub(1, #"cervantes") == "cervantes" then
             return require("device/cervantes/device")
+        elseif platform == "imxepdc" then
+            return require("device/imxepdc/device")
         elseif platform:sub(1, #"kindle") == "kindle" then
             return require("device/kindle/device")
         elseif platform:sub(1, #"kobo") == "kobo" then
